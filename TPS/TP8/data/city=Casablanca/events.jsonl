@@ -1,0 +1,8 @@
+{"order_id": "ORD-20260512-0002", "city": "Casablanca", "courier_id": "CRR-12", "amount": 890.5, "event_type": "order_created", "event_time": "2026-05-12T15:54:30.737275", "write_time": 1778601271.2387638}
+{"order_id": "ORD-20260512-0003", "city": "Casablanca", "courier_id": "CR3", "amount": 300, "event_type": "order_created", "event_time": "2026-05-12T15:59:58.224982", "write_time": 1778601599.226464}
+{"order_id": "ORD-20260512-0003", "city": "Casablanca", "courier_id": "CR3", "amount": 300, "event_type": "order_created", "event_time": "2026-05-12T16:00:39.495178", "write_time": 1778601640.4958549}
+{"order_id": "ORD-20260512-0003", "city": "Casablanca", "courier_id": "CR3", "amount": 300, "event_type": "order_created", "event_time": "2026-05-12T16:03:29.609143", "write_time": 1778601810.6069787}
+{"order_id": "ORD-20260512-0003", "city": "Casablanca", "courier_id": "CR3", "amount": 300, "event_type": "order_created", "event_time": "2026-05-12T16:04:20.527988", "write_time": 1778601861.536812}
+{"order_id": "ORD-20260512-0003", "city": "Casablanca", "courier_id": "CR3", "amount": 300, "event_type": "order_created", "event_time": "2026-05-12T16:06:26.727304", "write_time": 1778601987.74227}
+{"order_id": "ORD-20260512-0002", "city": "Casablanca", "courier_id": "CR2", "amount": 890.5, "event_type": "order_created", "event_time": "2026-05-12T16:11:20.051726", "write_time": 1778602280.553886}
+{"order_id": "ORD-20260512-0002", "city": "Casablanca", "courier_id": "CR2", "amount": 890.5, "event_type": "order_created", "event_time": "2026-05-12T16:12:04.672661", "write_time": 1778602325.1766496}

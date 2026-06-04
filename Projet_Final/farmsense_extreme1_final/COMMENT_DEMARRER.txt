@@ -1,0 +1,59 @@
+=======================================================
+  FARMSE NS E  –  GUIDE DE DEMARRAGE
+=======================================================
+
+ETAPE 1 : Obtenir la cle API Gemini GRATUITE
+---------------------------------------------
+1. Va sur : https://aistudio.google.com
+2. Connecte-toi avec ton compte Google
+3. Clique sur "Get API Key" (bouton bleu en haut)
+4. Clique sur "Create API key"
+5. Copie la cle (elle ressemble a : AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX)
+
+ETAPE 2 : Coller ta cle dans le projet
+----------------------------------------
+1. Ouvre le fichier : dashboard/app.py
+2. Trouve la ligne (vers le bas du fichier) :
+       GEMINI_API_KEY = "COLLE_TA_CLE_ICI"
+3. Remplace COLLE_TA_CLE_ICI par ta vraie cle, exemple :
+       GEMINI_API_KEY = "AIzaSyABCDEFGHIJKLMNOP123456"
+4. Sauvegarde le fichier (Ctrl+S)
+
+ETAPE 3 : Installer Flask (une seule fois)
+-------------------------------------------
+Ouvre un terminal dans le dossier project_smartfarm et tape :
+    pip install flask
+
+ETAPE 4 : Lancer l'application
+--------------------------------
+Dans le terminal, va dans le dossier dashboard :
+    cd dashboard
+Puis lance :
+    python app.py
+
+ETAPE 5 : Ouvrir dans le navigateur
+-------------------------------------
+Va sur : http://localhost:8000
+
+Tu verras le dashboard avec :
+  - Les 4 cartes de capteurs (temperature, humidite, sol, irrigation)
+  - Les 3 graphiques en temps reel
+  - Le rapport d'irrigation
+  - FarmBot IA (chatbot) a droite — pose-lui n'importe quelle question !
+
+=======================================================
+  QUESTIONS FREQUENTES
+=======================================================
+
+Le chatbot repond "cle API invalide" ?
+  → Verifie que tu as bien colle ta cle dans app.py
+  → La cle doit etre entre guillemets, pas d'espace avant/apres
+
+Le port 8000 est deja utilise ?
+  → Ouvre app.py, change port=8000 par port=8001
+  → Puis va sur http://localhost:8001
+
+Flask n'est pas reconnu ?
+  → Essaie : python -m pip install flask
+  → Ou : pip3 install flask
+=======================================================

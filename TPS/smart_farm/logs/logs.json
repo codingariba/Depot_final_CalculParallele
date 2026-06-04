@@ -1,0 +1,4 @@
+{"request_id": "1a2b3c4d", "message_type": "sensor_data", "decision": "accepted", "reasons": [], "processing_time_ms": 10}
+{"request_id": "2b3c4d5e", "message_type": "sensor_data", "decision": "accepted", "reasons": [], "processing_time_ms": 12}
+{"request_id": "3c4d5e6f", "message_type": "sensor_data", "decision": "accepted", "reasons": [], "processing_time_ms": 11}
+{"request_id": "4d5e6f7g", "message_type": "sensor_data", "decision": "accepted", "reasons": [], "processing_time_ms": 9}

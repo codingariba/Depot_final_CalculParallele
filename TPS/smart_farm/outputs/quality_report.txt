@@ -1,0 +1,26 @@
+Total records: 2
+Missing values per column:
+sensor_id          0
+site_id            0
+timestamp          0
+temperature        0
+humidity           0
+irrigation         0
+pm25               1
+request_id         0
+pm10               1
+irrigation_flag    0
+heat_index         0
+hour               0
+day_of_week        0
+dtype: int64
+Temperature statistics:
+count     2.00000
+mean     24.25000
+std       1.06066
+min      23.50000
+25%      23.87500
+50%      24.25000
+75%      24.62500
+max      25.00000
+Name: temperature, dtype: float64

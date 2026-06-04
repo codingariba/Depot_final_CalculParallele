@@ -1,0 +1,38 @@
+[
+  {
+    "request_id": "1",
+    "timestamp": "2026-03-03T10:00:00",
+    "sensor_id": "S1",
+    "site_id": "ZoneA",
+    "temperature": 25.0,
+    "humidity": 55.0,
+    "irrigation": "ON",
+    "pump": "OFF",
+    "fan": "ON",
+    "battery": 90
+  },
+  {
+    "request_id": "2",
+    "timestamp": "2026-03-03T10:05:00",
+    "sensor_id": "S2",
+    "site_id": "ZoneB",
+    "temperature": 27.5,
+    "humidity": 65.0,
+    "irrigation": "OFF",
+    "pump": "ON",
+    "fan": "OFF",
+    "battery": 80
+  },
+  {
+    "request_id": "3",
+    "timestamp": "2026-03-03T10:10:00",
+    "sensor_id": "S3",
+    "site_id": "ZoneC",
+    "temperature": 22.0,
+    "humidity": 45.0,
+    "irrigation": "ON",
+    "pump": "OFF",
+    "fan": "OFF",
+    "battery": 95
+  }
+]

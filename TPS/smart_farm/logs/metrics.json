@@ -1,0 +1,7 @@
+{
+  "messages_received": 4,
+  "messages_accepted": 4,
+  "messages_rejected": 0,
+  "main_rejection_causes": [],
+  "avg_processing_time_ms": 10.5
+}

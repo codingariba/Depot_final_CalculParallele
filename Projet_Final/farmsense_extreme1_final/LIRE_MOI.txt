@@ -1,0 +1,68 @@
+╔══════════════════════════════════════════════════════╗
+║         FARMSENSE – INSTRUCTIONS SIMPLES             ║
+╚══════════════════════════════════════════════════════╝
+
+Ta clé Gemini est DEJA dans le fichier app.py.
+Tu n'as RIEN à modifier.
+
+══════════════════════════════════════════════════════
+  ETAPE 1 — Installer Flask (une seule fois)
+══════════════════════════════════════════════════════
+
+  Ouvre un terminal (invite de commandes) et tape :
+
+      pip install flask
+
+  Appuie sur Entrée et attends que ca finisse.
+
+══════════════════════════════════════════════════════
+  ETAPE 2 — Lancer l'application
+══════════════════════════════════════════════════════
+
+  IMPORTANT : Tu dois aller dans le bon dossier !
+  Dans le terminal, tape ces 2 commandes :
+
+      cd chemin\vers\farmsense_v3\dashboard
+
+  Exemple si tu as extrait sur le Bureau :
+      cd C:\Users\TonNom\Desktop\farmsense_v3\dashboard
+
+  Puis :
+      python app.py
+
+  Tu dois voir :
+      * Running on http://127.0.0.1:8000
+
+══════════════════════════════════════════════════════
+  ETAPE 3 — Ouvrir dans le navigateur
+══════════════════════════════════════════════════════
+
+  Ouvre Chrome ou Firefox et va sur :
+
+      http://localhost:8000
+
+  Tu verras le dashboard AVEC le chatbot FarmBot a droite !
+
+══════════════════════════════════════════════════════
+  PROBLEMES COURANTS
+══════════════════════════════════════════════════════
+
+  "python n'est pas reconnu"
+  → Essaie :  python3 app.py
+
+  "No module named flask"
+  → Retape :  pip install flask
+  → Ou :      pip3 install flask
+
+  "Address already in use" / port occupé
+  → Ouvre dashboard/app.py
+  → Change port=8000 par port=8001
+  → Va sur http://localhost:8001
+
+  Page blanche ou ancienne page
+  → Vide le cache : Ctrl+Shift+R dans le navigateur
+
+══════════════════════════════════════════════════════
+  RACCOURCI : Double-clique sur LANCER_WINDOWS.bat
+  (Windows seulement — fait tout automatiquement)
+══════════════════════════════════════════════════════

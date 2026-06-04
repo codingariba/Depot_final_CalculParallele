@@ -1,0 +1,9 @@
+{
+  "events_processed": 13,
+  "windows_flushed": 10,
+  "late_accepted": 2,
+  "dropped": 1,
+  "duration_seconds": 3.97,
+  "throughput_eps": 3.27,
+  "remaining_state_keys": 0
+}

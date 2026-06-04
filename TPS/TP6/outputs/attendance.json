@@ -1,0 +1,72 @@
+[
+  {
+    "matricule": "2023001",
+    "etablissement": "eidia",
+    "entries": 2,
+    "exits": 1,
+    "late_events": 1
+  },
+  {
+    "matricule": "2023002",
+    "etablissement": "biomed",
+    "entries": 2,
+    "exits": 2,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023003",
+    "etablissement": "pharmacie",
+    "entries": 1,
+    "exits": 1,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023004",
+    "etablissement": "medecine",
+    "entries": 1,
+    "exits": 1,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023005",
+    "etablissement": "archi",
+    "entries": 1,
+    "exits": 0,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023006",
+    "etablissement": "eps",
+    "entries": 1,
+    "exits": 1,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023007",
+    "etablissement": "sorbonne",
+    "entries": 1,
+    "exits": 1,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023008",
+    "etablissement": "infirmerie",
+    "entries": 1,
+    "exits": 0,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023009",
+    "etablissement": "eidia",
+    "entries": 1,
+    "exits": 0,
+    "late_events": 0
+  },
+  {
+    "matricule": "2023010",
+    "etablissement": "biomed",
+    "entries": 1,
+    "exits": 1,
+    "late_events": 0
+  }
+]

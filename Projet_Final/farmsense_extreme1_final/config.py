@@ -1,0 +1,4 @@
+SOIL_THRESHOLD = 30
+TEMP_THRESHOLD = 28
+
+DATA_FILE = "data/farm_data.csv"

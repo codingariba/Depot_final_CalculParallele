@@ -1,0 +1,4 @@
+{"order_id": "ORD-20260512-0003", "city": "Rabat", "courier_id": "CRR-03", "amount": 120.0, "event_type": "order_created", "event_time": "2026-05-12T15:54:31.241540", "write_time": 1778601272.2597394}
+{"order_id": "ORD-20260512-0002", "city": "Rabat", "courier_id": "CR2", "amount": 200, "event_type": "order_created", "event_time": "2026-05-12T16:00:38.994193", "write_time": 1778601639.497706}
+{"order_id": "ORD-20260512-0002", "city": "Rabat", "courier_id": "CR2", "amount": 200, "event_type": "order_created", "event_time": "2026-05-12T16:03:29.106193", "write_time": 1778601809.6098294}
+{"order_id": "ORD-20260512-0002", "city": "Rabat", "courier_id": "CR2", "amount": 200, "event_type": "order_created", "event_time": "2026-05-12T16:06:26.225807", "write_time": 1778601986.7278345}

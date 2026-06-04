@@ -1,0 +1,58 @@
+[
+  {
+    "matricule": "2023001",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "entries": 1,
+    "exits": 0,
+    "net_presence": 1
+  },
+  {
+    "matricule": "2023001",
+    "window_start": 1748765640,
+    "window_end": 1748765760,
+    "entries": 0,
+    "exits": 1,
+    "net_presence": -1
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748766000,
+    "window_end": 1748766120,
+    "entries": 0,
+    "exits": 1,
+    "net_presence": -1
+  },
+  {
+    "matricule": "2023006",
+    "window_start": 1748768400,
+    "window_end": 1748768520,
+    "entries": 0,
+    "exits": 1,
+    "net_presence": -1
+  },
+  {
+    "matricule": "2023010",
+    "window_start": 1748770200,
+    "window_end": 1748770320,
+    "entries": 0,
+    "exits": 1,
+    "net_presence": -1
+  },
+  {
+    "matricule": "2023001",
+    "window_start": 1748772240,
+    "window_end": 1748772360,
+    "entries": 1,
+    "exits": 0,
+    "net_presence": 1
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748773200,
+    "window_end": 1748773320,
+    "entries": 0,
+    "exits": 1,
+    "net_presence": -1
+  }
+]

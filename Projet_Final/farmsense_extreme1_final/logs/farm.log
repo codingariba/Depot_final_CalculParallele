@@ -1,0 +1,54 @@
+2026-05-11 16:53:02,929 - INFO - Farm Server Started
+2026-05-11 16:53:15,234 - INFO - Client connected: ('127.0.0.1', 50655)
+2026-05-11 16:53:15,253 - INFO - Data received: {'timestamp': '2026-05-11 16:53:15.233491', 'temperature': 32.2, 'humidity': 87.78, 'soil_moisture': 61.94, 'irrigation': 'PUMP OFF'}
+2026-05-11 16:53:20,261 - INFO - Data received: {'timestamp': '2026-05-11 16:53:20.255320', 'temperature': 28.46, 'humidity': 83.33, 'soil_moisture': 55.85, 'irrigation': 'PUMP OFF'}
+2026-05-11 16:53:25,268 - INFO - Data received: {'timestamp': '2026-05-11 16:53:25.262801', 'temperature': 21.45, 'humidity': 84.34, 'soil_moisture': 62.89, 'irrigation': 'PUMP OFF'}
+2026-05-11 16:53:30,270 - WARNING - High temperature detected!
+2026-05-11 16:53:30,271 - INFO - Data received: {'timestamp': '2026-05-11 16:53:30.269205', 'temperature': 36.17, 'humidity': 46.41, 'soil_moisture': 75.65, 'irrigation': 'PUMP OFF'}
+2026-05-11 16:53:35,275 - WARNING - High temperature detected!
+2026-05-11 16:53:35,275 - INFO - Data received: {'timestamp': '2026-05-11 16:53:35.272015', 'temperature': 36.64, 'humidity': 73.7, 'soil_moisture': 57.79, 'irrigation': 'PUMP OFF'}
+2026-05-11 16:53:37,135 - ERROR - [WinError 10054] Une connexion existante a d˚ Ítre fermÈe par líhÙte distant
+2026-05-11 16:53:37,135 - INFO - Client disconnected: ('127.0.0.1', 50655)
+2026-05-12 10:47:34,174 - INFO - Farm Server Started
+2026-05-12 10:47:42,560 - INFO - Client connected: ('127.0.0.1', 56875)
+2026-05-12 10:47:42,570 - WARNING - High temperature detected!
+2026-05-12 10:47:42,570 - INFO - Data received: {'timestamp': '2026-05-12 10:47:42.559809', 'temperature': 38.19, 'humidity': 64.65, 'soil_moisture': 76.15, 'irrigation': 'PUMP OFF'}
+2026-05-12 10:47:47,573 - INFO - Data received: {'timestamp': '2026-05-12 10:47:47.571286', 'temperature': 27.91, 'humidity': 64.33, 'soil_moisture': 56.15, 'irrigation': 'PUMP OFF'}
+2026-05-12 10:47:52,580 - INFO - Data received: {'timestamp': '2026-05-12 10:47:52.574329', 'temperature': 22.26, 'humidity': 77.87, 'soil_moisture': 77.29, 'irrigation': 'PUMP OFF'}
+2026-05-12 10:47:57,587 - WARNING - High temperature detected!
+2026-05-12 10:47:57,588 - INFO - Data received: {'timestamp': '2026-05-12 10:47:57.582433', 'temperature': 39.08, 'humidity': 51.9, 'soil_moisture': 41.81, 'irrigation': 'PUMP OFF'}
+2026-05-12 10:48:02,591 - WARNING - Critical soil dryness!
+2026-05-12 10:48:02,592 - INFO - Data received: {'timestamp': '2026-05-12 10:48:02.590302', 'temperature': 20.29, 'humidity': 64.8, 'soil_moisture': 24.54, 'irrigation': 'PUMP ON'}
+2026-05-12 10:48:05,274 - ERROR - [WinError 10054] Une connexion existante a d˚ Ítre fermÈe par líhÙte distant
+2026-05-12 10:48:05,274 - INFO - Client disconnected: ('127.0.0.1', 56875)
+2026-05-12 10:49:48,803 - INFO - Farm Server Started
+2026-05-12 10:49:55,010 - INFO - Client connected: ('127.0.0.1', 56890)
+2026-05-12 10:49:55,018 - WARNING - High temperature detected!
+2026-05-12 10:49:55,018 - INFO - Data received: {'timestamp': '2026-05-12 10:49:55.009885', 'temperature': 33.3, 'humidity': 42.64, 'soil_moisture': 59.5, 'irrigation': 'PUMP OFF'}
+2026-05-12 10:49:55,153 - INFO - Client disconnected: ('127.0.0.1', 56890)
+2026-05-12 11:21:55,685 - server - INFO - Smart Farm Server Started
+2026-05-12 11:24:44,619 - server - INFO - Smart Farm Server Started
+2026-05-12 11:24:44,620 - server - INFO - Listening on 0.0.0.0:5050
+2026-05-12 11:24:44,620 - server - INFO - Waiting for sensor connections...
+2026-05-12 11:24:53,937 - server - INFO - Device connected from ('127.0.0.1', 53450)
+2026-05-12 11:24:53,937 - handler - INFO - Raw data received: {"temperature": 18.669615731793357, "humidity": 80.5012818617497, "soil_moisture": 22.509646714615222}
+2026-05-12 11:24:53,937 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:24:58,938 - server - INFO - Device connected from ('127.0.0.1', 53452)
+2026-05-12 11:24:58,939 - handler - INFO - Raw data received: {"temperature": 24.15177746283203, "humidity": 69.38149073343968, "soil_moisture": 72.61949039772466}
+2026-05-12 11:24:58,939 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:25:03,941 - server - INFO - Device connected from ('127.0.0.1', 53453)
+2026-05-12 11:25:03,941 - handler - INFO - Raw data received: {"temperature": 30.917096060920784, "humidity": 31.19526556878681, "soil_moisture": 75.36449760326714}
+2026-05-12 11:25:03,941 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:25:08,943 - server - INFO - Device connected from ('127.0.0.1', 53454)
+2026-05-12 11:25:08,944 - handler - INFO - Raw data received: {"temperature": 37.34967605296761, "humidity": 75.9963969293585, "soil_moisture": 35.296492837079214}
+2026-05-12 11:25:08,945 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:25:13,948 - server - INFO - Device connected from ('127.0.0.1', 53455)
+2026-05-12 11:25:13,948 - handler - INFO - Raw data received: {"temperature": 24.03726717039099, "humidity": 80.5348541616869, "soil_moisture": 39.79093361748589}
+2026-05-12 11:25:13,949 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:25:18,950 - server - INFO - Device connected from ('127.0.0.1', 53456)
+2026-05-12 11:25:18,950 - handler - INFO - Raw data received: {"temperature": 39.58290738077168, "humidity": 69.68618403517355, "soil_moisture": 54.25688153975488}
+2026-05-12 11:25:18,950 - alerts - WARNING - Extreme heat detected
+2026-05-12 11:25:18,950 - handler - INFO - Decision: IRRIGATION OFF ‚ùå
+2026-05-12 11:25:23,951 - server - INFO - Device connected from ('127.0.0.1', 53457)
+2026-05-12 11:25:23,952 - handler - INFO - Raw data received: {"temperature": 23.619662225239022, "humidity": 56.99090194486577, "soil_moisture": 72.32527863200403}
+2026-05-12 11:25:23,952 - handler - INFO - Decision: IRRIGATION OFF ‚ùå

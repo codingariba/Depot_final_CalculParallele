@@ -1,0 +1,3 @@
+sensor_id,site_id,timestamp,temperature,humidity,irrigation,pm25,request_id,pm10,irrigation_flag,heat_index,hour,day_of_week
+S1,ZoneA,2026-03-03 12:00:00,23.5,45,OFF,12.0,8a1db281-3d98-4976-b564-d87c95dbc031,,0,28.0,12,1
+S2,ZoneB,2026-03-03 12:05:00,25.0,50,ON,,73ca4e61-e217-487d-84d9-604723c93939,20.0,1,30.0,12,1

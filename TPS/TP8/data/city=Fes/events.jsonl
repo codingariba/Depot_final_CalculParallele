@@ -1,0 +1,12 @@
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CRR-07", "amount": 245.0, "event_type": "order_created", "event_time": "2026-05-12T15:54:30.236048", "write_time": 1778601271.2404287}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CRR-07", "amount": 550.0, "event_type": "order_created", "event_time": "2026-05-12T15:54:31.744605", "write_time": 1778601272.2567103}
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CR1", "amount": 100, "event_type": "order_created", "event_time": "2026-05-12T15:59:57.223287", "write_time": 1778601598.2253056}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CR1", "amount": 150, "event_type": "order_created", "event_time": "2026-05-12T15:59:58.726468", "write_time": 1778601599.2307405}
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CR1", "amount": 100, "event_type": "order_created", "event_time": "2026-05-12T16:00:38.493611", "write_time": 1778601639.496251}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CR1", "amount": 150, "event_type": "order_created", "event_time": "2026-05-12T16:00:39.996770", "write_time": 1778601640.5004892}
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CR1", "amount": 100, "event_type": "order_created", "event_time": "2026-05-12T16:04:19.525570", "write_time": 1778601860.5318377}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CR1", "amount": 150, "event_type": "order_created", "event_time": "2026-05-12T16:04:21.030615", "write_time": 1778601861.5404167}
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CR1", "amount": 100, "event_type": "order_created", "event_time": "2026-05-12T16:06:25.724640", "write_time": 1778601986.7267277}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CR1", "amount": 150, "event_type": "order_created", "event_time": "2026-05-12T16:06:27.228973", "write_time": 1778601987.7516103}
+{"order_id": "ORD-20260512-0001", "city": "Fes", "courier_id": "CR1", "amount": 245.0, "event_type": "order_created", "event_time": "2026-05-12T16:16:09.615822", "write_time": 1778602570.62088}
+{"order_id": "ORD-20260512-0004", "city": "Fes", "courier_id": "CR1", "amount": 550.0, "event_type": "order_created", "event_time": "2026-05-12T16:16:11.148771", "write_time": 1778602571.6260314}
